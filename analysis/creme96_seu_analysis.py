@@ -63,7 +63,6 @@ def weibull(L, L0=1.29, W=20.0, s=1.0, sig=2e-10):
 
 L = np.linspace(0, 60, 601)
 table2 = {'N':1.3,'O':1.7,'Ne':2.9,'Si':5.6,'Cl':9.1,'Ar':9.6,'V':15.1,'Cu':25.2,'Kr':40.0,'Xe':63.9}
-# Approximate points read by eye from Fig. 8: replace with properly digitized values if you have them.
 fig8_approx = np.array([[1.3,1e-13],[9.5,4.5e-11],[10.0,6e-11],[26.0,1.2e-10],[41.0,1.8e-10]])
 
 fig, ax = plt.subplots(figsize=(7,4.5))
