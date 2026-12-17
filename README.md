@@ -20,7 +20,7 @@ Weibull: L0 = 1.29, W = 20, s = 1, sigma_sat = 2e-10 cm2/bit. RPP 0.14 x 0.14 x 
 - data/creme96_runs.csv: all 34 runs (rate per bit and per device per day)
 - data/creme96_sensitivity.csv: sensitivity table
 - figures/: figures used in the presentation
-- creme96_inputs_outputs/: CREME96 files for each run
+- creme96_inputs_outputs/: CREME96 HUP files for each run
 - notebook/lab_notebook.pdf: lab notebook
 
 ## How to reproduce
