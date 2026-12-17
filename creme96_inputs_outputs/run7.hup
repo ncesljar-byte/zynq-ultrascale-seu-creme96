@@ -1,0 +1,45 @@
+ 20 7b.HUP                                                                 21010
+ %Created by CREME96:HI_UPSET_DRIVER Version  210 on  20261209 at 173619.2
+ %Input Integral LET Spectrum File: baseline.let                            
+ %Created by CREME96:LETSPEC_DRIVER Version  210 on  20261209 at 160441.9       
+ %ZMIN =  1 ZMAX = 28 LETMIN = 1.00E+00 LETMAX = 1.10E+05 MeV-cm2/g LBINS = 1002
+ %EMINCUT = 1.00E-01 MeV/nuc                                                    
+ %TARGET MATERIAL = SILICON                                                     
+ %Input File to LETSPEC_DRIVER: baseline.tfx                                    
+ %Created by CREME96:TRANSPORT_DRIVER Version  210 on  20261209 at 160414.7     
+ %ZMIN =  1 ZMAX = 28  EMIN = 1.0000E-01 EMAX = 1.0000E+05 MeV/nuc  MBINS = 1002
+ %Thickness =   100.0000 mils      ALUMINUM                                     
+ %Input File to TRANSPORT_DRIVER: baseline.flx                                  
+ %Created by CREME96:FLUX_DRIVER Version  210 on  20261209 at 160350.3          
+ %ZMIN =  1 ZMAX = 28                                                           
+ %IMODE  =   0 SOLAR-QUIET MODE: YEAR =  1977.0000                              
+ %ITRANS =   1 INSIDE MAGNETOSPHERE/NO TRAPPED FLUXES                           
+ %INPUT GEOMAGNETIC TRANSMISSION FILE: 1a.gtf                                   
+ %Created by CREME96:GTRANS_DRIVER Version  210 on  20261209 at 155146.2        
+ %Incl =  51.600 deg  Apo = 0.4500E+03 Peri = 0.4500E+03 km   0.00   0.00   0.00
+ %ISTORM = 0 IPRECALC = 1  Grid Epoch = 1980.0   L Bin: 0.0000E+00 0.1000E+07   
+ %Relative dwell time = 0.1000E+01                                              
+
+  REPORT NO.    1:   bit T O D O                             
+  RPP Dimensions: X =    0.14000  Y =    0.14000  Z =    1.00000 microns.
+  Funnel length =    0.00000 microns.
+  CROSS-SECTION INPUT   4  WEIBULL FIT: 
+      ONSET   =     1.290 MeV-cm2/milligram
+      WIDTH   =    20.000 MeV-cm2/milligram
+      POWER   =     0.700 (dimensionless)
+      PLATEAU =     0.020 square microns/bit
+  Number of bits =   1.00000E+00
+  Rates:      SEEs/bit/second     /bit/day    /device/second    /device/day
+  *****   1     1.01020E-16     8.72816E-12     1.01020E-16     8.72816E-12
+
+  REPORT NO.    2:   device T O D O                          
+  RPP Dimensions: X =    0.14000  Y =    0.14000  Z =    1.00000 microns.
+  Funnel length =    0.00000 microns.
+  CROSS-SECTION INPUT   4  WEIBULL FIT: 
+      ONSET   =     1.290 MeV-cm2/milligram
+      WIDTH   =    20.000 MeV-cm2/milligram
+      POWER   =     0.700 (dimensionless)
+      PLATEAU =     0.020 square microns/bit
+  Number of bits =   2.10000E+08
+  Rates:      SEEs/bit/second     /bit/day    /device/second    /device/day
+  *****   2     1.01020E-16     8.72816E-12     2.12143E-08     1.83291E-03
