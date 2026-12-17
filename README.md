@@ -40,4 +40,4 @@ Zynq UltraScale+ field programmable gate array (FPGA)," in Proc. IEEE REDW,
 Waikoloa, HI, USA, Jul. 2018, pp. 1-5, doi: 10.1109/NSREC.2018.8584319.
 EOF
 
-printf "__pycache__/\n*.pyc\n.ipynb_checkpoints/\n.DS_Store\n" > .gitignore
+
